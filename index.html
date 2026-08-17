@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Datenschutzerklärung – StreetFog</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff;
+    --text: #1a1a1a;
+    --muted: #55606b;
+    --accent: #2f6f4f;
+    --border: #e2e5e8;
+    --card: #f6f7f8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14181b;
+      --text: #eef1f2;
+      --muted: #a3adb5;
+      --accent: #6fbf8f;
+      --border: #2a3136;
+      --card: #1b2124;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 2.5rem 1.5rem 4rem;
+  }
+  h1 {
+    font-size: 1.6rem;
+    margin-bottom: 0.25rem;
+  }
+  .subtitle {
+    color: var(--muted);
+    font-size: 0.95rem;
+    margin-bottom: 2rem;
+  }
+  .notice {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1rem 1.25rem;
+    margin-bottom: 2rem;
+    font-size: 0.95rem;
+  }
+  h2 {
+    font-size: 1.15rem;
+    margin-top: 2.25rem;
+    margin-bottom: 0.5rem;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 0.35rem;
+  }
+  h3 {
+    font-size: 1rem;
+    margin-top: 1.25rem;
+    margin-bottom: 0.35rem;
+  }
+  p, li { font-size: 0.97rem; }
+  ul { padding-left: 1.3rem; }
+  a { color: var(--accent); }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0.75rem 0;
+    font-size: 0.92rem;
+  }
+  th, td {
+    text-align: left;
+    padding: 0.5rem 0.6rem;
+    border: 1px solid var(--border);
+    vertical-align: top;
+  }
+  th { background: var(--card); }
+  footer {
+    margin-top: 3rem;
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+</style>
+</head>
+<body>
+<main>
+
+  <h1>Datenschutzerklärung – StreetFog</h1>
+  <p class="subtitle">Stand: 17. August 2026</p>
+
+  <div class="notice">
+    <strong>Hinweis zum Status dieser App:</strong> StreetFog befindet sich aktuell in einer geschlossenen
+    Testphase mit einem ausgewählten, kleinen Nutzerkreis über TestFlight. Es handelt sich nicht um eine
+    öffentlich vermarktete oder kommerzielle Anwendung. Diese Erklärung wird vor einer etwaigen
+    öffentlichen Veröffentlichung im App Store überarbeitet und erweitert.
+  </div>
+
+  <h2>1. Verantwortlicher</h2>
+  <p>
+    Verantwortlich für die Datenverarbeitung im Rahmen dieser App ist:<br>
+    Yannick Eul<br>
+    E-Mail: <a href="mailto:streetfog.app@gmail.com">streetfog.app@gmail.com</a>
+  </p>
+
+  <h2>2. Welche Daten werden verarbeitet?</h2>
+
+  <h3>2.1 Konto- und Anmeldedaten</h3>
+  <ul>
+    <li>Spielername</li>
+    <li>E-Mail-Adresse</li>
+    <li>Passwort (wird nicht im Klartext, sondern nur als Hash gespeichert – Verarbeitung erfolgt durch den Auth-Dienst von Supabase)</li>
+  </ul>
+
+  <h3>2.2 Standortdaten</h3>
+  <p>
+    StreetFog zeichnet deinen GPS-Standort während einer aktiven Fahrtaufzeichnung auf – auch dann,
+    wenn sich die App im Hintergrund befindet oder der Bildschirm gesperrt ist (Hintergrund-Standortmodus).
+    Das ist notwendig, damit gefahrene Strecken vollständig erfasst werden, auch wenn du die App
+    während der Fahrt nicht aktiv im Vordergrund hast. Ohne diese Berechtigung funktioniert die
+    Kernfunktion der App (Nebel-Aufdeckung) nicht.
+  </p>
+  <p>
+    Aus den aufgezeichneten Standortpunkten wird eine Routen-Geometrie berechnet und an das Backend
+    übertragen. Die Rohdaten der einzelnen Fahrten sind ausschließlich für dich selbst einsehbar (siehe
+    Abschnitt 4).
+  </p>
+
+  <h3>2.3 Fortschritts- und Spieldaten</h3>
+  <ul>
+    <li>Gefahrene Gesamtdistanz, neu entdeckte Kilometer, Punkte, Level</li>
+    <li>Freigeschaltete Medaillen</li>
+    <li>Besuchte Regionen (Bundesländer, Landeshauptstädte)</li>
+  </ul>
+  <p>Diese aggregierten Werte sind Teil der Rangliste und deines öffentlichen Profils und damit für andere Nutzer:innen der App einsehbar.</p>
+
+  <h3>2.4 Freundesliste</h3>
+  <p>
+    Wenn du Freundschaftsanfragen sendest oder annimmst, wird diese Verknüpfung zwischen den beiden
+    Konten gespeichert, damit Level/Fortschritt gegenseitig sichtbar sind.
+  </p>
+
+  <h3>2.5 Feedback</h3>
+  <p>
+    Wenn du über die App Feedback sendest, werden dein Freitext sowie optionale technische
+    Diagnosedaten (Gerätemodell, iOS-Version, App-Version) übertragen. Diese Diagnosedaten kannst du
+    vor dem Absenden einzeln entfernen.
+  </p>
+
+  <h2>3. Zu welchem Zweck und auf welcher Rechtsgrundlage?</h2>
+  <table>
+    <tr><th>Daten</th><th>Zweck</th><th>Rechtsgrundlage</th></tr>
+    <tr><td>Konto-/Anmeldedaten</td><td>Registrierung, Login, geräteübergreifender Fortschritt</td><td>Art. 6 Abs. 1 lit. b DSGVO (Vertrag bzw. vertragsähnliches Nutzungsverhältnis)</td></tr>
+    <tr><td>Standortdaten</td><td>Kernfunktion: Nebel-Aufdeckung, Routen- und Distanzberechnung</td><td>Art. 6 Abs. 1 lit. a DSGVO (Einwilligung über die iOS-Standortberechtigung)</td></tr>
+    <tr><td>Fortschritts-/Spieldaten</td><td>Level-/Medaillensystem, Rangliste, öffentliches Profil</td><td>Art. 6 Abs. 1 lit. b DSGVO</td></tr>
+    <tr><td>Freundesliste</td><td>Sozialfunktion innerhalb der App</td><td>Art. 6 Abs. 1 lit. b DSGVO</td></tr>
+    <tr><td>Feedback</td><td>Fehlerbehebung, Weiterentwicklung der App</td><td>Art. 6 Abs. 1 lit. a DSGVO (freiwillige Angabe)</td></tr>
+  </table>
+
+  <h2>4. Wer erhält deine Daten?</h2>
+  <p>
+    Es findet keine Weitergabe an Dritte zu Werbe- oder Marketingzwecken statt. Daten werden lediglich
+    an folgende Auftragsverarbeiter übermittelt, die die App technisch betreiben:
+  </p>
+  <ul>
+    <li>
+      <strong>Supabase</strong> (Datenbank, Authentifizierung, Backend) – das genutzte Projekt ist in
+      einer EU-Region gehostet, es findet daher keine Datenübermittlung in ein Drittland außerhalb der
+      EU statt.
+    </li>
+    <li>
+      <strong>Apple</strong> – für die App-Distribution über TestFlight sowie für optionale
+      Hintergrundfunktionen (z. B. lokale Benachrichtigungen, Live Activity), die ausschließlich auf
+      deinem Gerät ablaufen.
+    </li>
+  </ul>
+  <p>
+    Routendaten (die genaue geografische Historie deiner Fahrten) sind ausschließlich für dein eigenes
+    Konto zugänglich (technisch durch Row-Level-Security in der Datenbank abgesichert) und werden nicht
+    mit anderen Nutzer:innen geteilt. Sichtbar für andere sind nur die daraus berechneten aggregierten
+    Werte (siehe 2.3).
+  </p>
+
+  <h2>5. Wie lange werden Daten gespeichert?</h2>
+  <p>
+    Deine Daten werden gespeichert, solange dein Konto besteht. Du kannst dein Konto jederzeit direkt in
+    der App vollständig löschen (Einstellungen → Konto löschen). Dabei werden alle zugehörigen Daten
+    (Profil, Statistiken, Medaillen, Routen, Freundschaften) automatisch mitgelöscht.
+  </p>
+
+  <h2>6. Deine Rechte</h2>
+  <p>Du hast jederzeit das Recht auf:</p>
+  <ul>
+    <li>Auskunft über die zu deiner Person gespeicherten Daten (Art. 15 DSGVO)</li>
+    <li>Berichtigung unrichtiger Daten (Art. 16 DSGVO)</li>
+    <li>Löschung deiner Daten (Art. 17 DSGVO) – auch selbstständig über die App möglich</li>
+    <li>Einschränkung der Verarbeitung (Art. 18 DSGVO)</li>
+    <li>Datenübertragbarkeit (Art. 20 DSGVO)</li>
+    <li>Widerruf einer erteilten Einwilligung mit Wirkung für die Zukunft (Art. 7 Abs. 3 DSGVO), z. B. durch Entzug der Standortberechtigung in den iOS-Einstellungen</li>
+    <li>Beschwerde bei einer Datenschutzaufsichtsbehörde (Art. 77 DSGVO)</li>
+  </ul>
+  <p>
+    Für alle Anfragen zu deinen Daten wende dich an: <a href="mailto:streetfog.app@gmail.com">streetfog.app@gmail.com</a>
+  </p>
+
+  <h2>7. Kein Tracking, keine Werbung</h2>
+  <p>
+    StreetFog verwendet derzeit keine Analyse-, Tracking- oder Werbe-SDKs von Drittanbietern. Es findet
+    keine Auswertung deines Verhaltens zu Werbezwecken statt.
+  </p>
+
+  <h2>8. Änderungen dieser Erklärung</h2>
+  <p>
+    Diese Datenschutzerklärung wird bei Änderungen an der App (insbesondere bei einer öffentlichen
+    Veröffentlichung im App Store oder Integration neuer Dienste wie Absturzberichte) entsprechend
+    angepasst. Die jeweils aktuelle Version ist unter dieser Adresse abrufbar.
+  </p>
+
+  <footer>
+    StreetFog – Datenschutzerklärung, Stand 17. August 2026
+  </footer>
+
+</main>
+</body>
+</html>
